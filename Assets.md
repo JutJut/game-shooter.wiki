@@ -1,5 +1,11 @@
+**Backgrounds**
+* [Stars](https://opengameart.org/content/stars-parallax-backgrounds)
+
 **Tile sets**
 * [https://www.gameart2d.com/free-sci-fi-platformer-tileset.html](https://www.gameart2d.com/free-sci-fi-platformer-tileset.html)
+* [Generic tiles](https://opengameart.org/content/generic-platformer-tiles)
+* [Underwater tiles](https://opengameart.org/content/underwater-diving-pack)
+* [Generic forest](https://opengameart.org/content/free-platformer-game-tileset)
 
 **Weapons**
 * [Some weapons](https://drive.google.com/drive/folders/12V-mHNB6bnW2WzgpJfRBQd-TG4pOO3yx)

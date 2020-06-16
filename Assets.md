@@ -6,6 +6,7 @@
 * [Generic tiles](https://opengameart.org/content/generic-platformer-tiles)
 * [Underwater tiles](https://opengameart.org/content/underwater-diving-pack)
 * [Generic forest](https://opengameart.org/content/free-platformer-game-tileset)
+- https://adamatomic.itch.io/cavernas
 
 **Weapons**
 * [Some weapons](https://drive.google.com/drive/folders/12V-mHNB6bnW2WzgpJfRBQd-TG4pOO3yx)
@@ -17,14 +18,6 @@
 * [Zombie](https://craftpix.net/freebies/2d-game-zombie-character-free-sprite-4/)
 * [Robot](https://craftpix.net/freebies/free-robot-sprite/)
 
-**Mics**
-* [Some pickups -1 ](https://craftpix.net/freebies/free-jumping-up-game-objects/)
-* [Some pickups - 2](https://craftpix.net/freebies/free-jumping-up-game-items/)
-* [Star](https://opengameart.org/content/star)
-* [Grid hud](https://opengameart.org/content/grid-hud)
-
-**Medieval Theme**
-- https://adamatomic.itch.io/cavernas (Tileset)
 - https://oco.itch.io/medieval-fantasy-character-pack
 - https://oco.itch.io/medieval-fantasy-character-pack-2
 - https://oco.itch.io/medieval-fantasy-character-pack-3
@@ -32,3 +25,10 @@
 - https://luizmelo.itch.io/wizard-pack
 - https://luizmelo.itch.io/fantasy-martial-characters
 - https://oco.itch.io/medieval-fantasy-character-pack-4
+
+**Mics**
+* [Some pickups -1 ](https://craftpix.net/freebies/free-jumping-up-game-objects/)
+* [Some pickups - 2](https://craftpix.net/freebies/free-jumping-up-game-items/)
+* [Star](https://opengameart.org/content/star)
+* [Grid hud](https://opengameart.org/content/grid-hud)
+- https://oco.itch.io/medieval-fantasy-props-pack

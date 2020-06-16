@@ -13,4 +13,4 @@
 
 **Mics**
 * [Some pickups -1 ](https://craftpix.net/freebies/free-jumping-up-game-objects/)
-[Some pickups - 2](https://craftpix.net/freebies/free-jumping-up-game-items/)
+* [Some pickups - 2](https://craftpix.net/freebies/free-jumping-up-game-items/)

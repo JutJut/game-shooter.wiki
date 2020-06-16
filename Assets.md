@@ -10,7 +10,6 @@
 - https://szadiart.itch.io/platformer-fantasy-set1
 
 **Weapons**
-* [Some weapons](https://drive.google.com/drive/folders/12V-mHNB6bnW2WzgpJfRBQd-TG4pOO3yx)
 
 **Characters**
 * [Aliens](https://craftpix.net/freebies/2d-game-alien-character-free-sprite/)

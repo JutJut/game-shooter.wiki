@@ -7,6 +7,7 @@
 * [Underwater tiles](https://opengameart.org/content/underwater-diving-pack)
 * [Generic forest](https://opengameart.org/content/free-platformer-game-tileset)
 - https://adamatomic.itch.io/cavernas
+- https://szadiart.itch.io/platformer-fantasy-set1
 
 **Weapons**
 * [Some weapons](https://drive.google.com/drive/folders/12V-mHNB6bnW2WzgpJfRBQd-TG4pOO3yx)
@@ -32,3 +33,6 @@
 * [Star](https://opengameart.org/content/star)
 * [Grid hud](https://opengameart.org/content/grid-hud)
 - https://oco.itch.io/medieval-fantasy-props-pack
+
+**Backgrounds**
+- https://aethrall.itch.io/demon-woods-parallax-background

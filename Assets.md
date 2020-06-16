@@ -1,15 +1,15 @@
 **Tile sets**
-[https://www.gameart2d.com/free-sci-fi-platformer-tileset.html](https://www.gameart2d.com/free-sci-fi-platformer-tileset.html)
+* [https://www.gameart2d.com/free-sci-fi-platformer-tileset.html](https://www.gameart2d.com/free-sci-fi-platformer-tileset.html)
 
 **Weapons**
-[Some weapons](https://drive.google.com/drive/folders/12V-mHNB6bnW2WzgpJfRBQd-TG4pOO3yx)
+* [Some weapons](https://drive.google.com/drive/folders/12V-mHNB6bnW2WzgpJfRBQd-TG4pOO3yx)
 
 **Characters**
-[Aliens](https://craftpix.net/freebies/2d-game-alien-character-free-sprite/)
-[Reaper](https://craftpix.net/freebies/free-reaper-man-chibi-2d-game-sprites/)
-[Terr](https://craftpix.net/freebies/2d-game-terrorists-character-free-sprites-sheets/)
-[Zombie](https://craftpix.net/freebies/2d-game-zombie-character-free-sprite-4/)
-[Robot](https://craftpix.net/freebies/free-robot-sprite/)
+* [Aliens](https://craftpix.net/freebies/2d-game-alien-character-free-sprite/)
+* [Reaper](https://craftpix.net/freebies/free-reaper-man-chibi-2d-game-sprites/)
+* [Terr](https://craftpix.net/freebies/2d-game-terrorists-character-free-sprites-sheets/)
+* [Zombie](https://craftpix.net/freebies/2d-game-zombie-character-free-sprite-4/)
+* [Robot](https://craftpix.net/freebies/free-robot-sprite/)
 
 **Mics**
-[Some pickups -1 ](https://craftpix.net/freebies/free-jumping-up-game-objects/)
+* [Some pickups -1 ](https://craftpix.net/freebies/free-jumping-up-game-objects/)

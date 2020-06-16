@@ -22,3 +22,13 @@
 * [Some pickups - 2](https://craftpix.net/freebies/free-jumping-up-game-items/)
 * [Star](https://opengameart.org/content/star)
 * [Grid hud](https://opengameart.org/content/grid-hud)
+
+**Medieval Theme**
+- https://adamatomic.itch.io/cavernas (Tileset)
+- https://oco.itch.io/medieval-fantasy-character-pack
+- https://oco.itch.io/medieval-fantasy-character-pack-2
+- https://oco.itch.io/medieval-fantasy-character-pack-3
+
+- https://luizmelo.itch.io/wizard-pack
+- https://luizmelo.itch.io/fantasy-martial-characters
+- https://oco.itch.io/medieval-fantasy-character-pack-4
